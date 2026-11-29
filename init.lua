@@ -1024,6 +1024,7 @@ do
   --
   -- For independent modules, uncomment the convenience loader:
   -- require 'custom.plugins'
+  require 'custom.plugins.neominimap'
   --
   -- `custom.plugins` automatically loads files from that directory, but their
   -- order is unspecified. If plugins depend on each other, keep them in the same
